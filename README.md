@@ -29,6 +29,6 @@ CosmoA is an arcade-style space game where you control a rocket navigating throu
     - **Move:** Tap the left or right side of the screen to steer the rocket. Or, use **A/D** to move horizontally using a keyboard. Use **W** to accelerate.  
     - **Objective:** Navigate through obstacles and reach the finish line. Avoid collisions with asteroids.  
 
-- **Move levels coming soon! I hope so...**
+- **More levels coming soon! I hope so...**
 
 ---
